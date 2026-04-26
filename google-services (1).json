@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "313228560981",
+    "project_id": "projetcontrole",
+    "storage_bucket": "projetcontrole.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:313228560981:android:8577eb26084537d39b62dc",
+        "android_client_info": {
+          "package_name": "com.example.smart_app_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD31g1WG5ZJDdaZDvfcrZLz11yZd3UAG-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,42 @@
+name: smart_app_flutter
+description: A new Flutter project with Firebase integration
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+# --- SECTION DES DÉPENDANCES (CORRECTE) ---
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase dependencies
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.6.2
+  cloud_firestore: ^5.6.12
+
+  # Maps dependency
+  google_maps_flutter: ^2.5.0 # Utilisez la dernière version stable
+
+  # HTTP package ajouté
+  http: ^1.1.0
+
+  # Optional dependencies
+  cupertino_icons: ^1.0.5
+  fluttertoast: ^8.2.1
+
+# --- FIN DE LA SECTION DES DÉPENDANCES ---
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/woman.png
+    - images/world_map.png
